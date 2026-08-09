@@ -1,0 +1,10 @@
+torch>=2.4
+torchvision>=0.19
+tqdm
+matplotlib
+numpy
+pandas
+pillow
+fastapi
+uvicorn[standard]
+python-multipart

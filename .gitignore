@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.safetensors
+.venv/
+venv/
+food_101/
+*.log
+.DS_Store
+# HF cache
+.cache/
+# Next
+client/node_modules/
+client/.next/
+client/dist/
+# Large weights (use HF Hub / LFS)
+api/nutrify_v1.2.pth
+nutrify_v1.2.pth
+# env
+.env
